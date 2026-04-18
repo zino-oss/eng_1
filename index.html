@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Лера и Женя: English Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Firebase SDK Compat libraries -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+
+    <!-- Firebase Login Screen -->
+    <div id="login-overlay"
+        style="position:fixed; top:0; left:0; width:100%; height:100%; background:var(--bg-color); z-index:9999; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+        <h1 style="font-family:'Comfortaa'; color:var(--text-main); font-size:3rem; margin-bottom:10px;">English Pro
+        </h1>
+        <div
+            style="font-family:'Montserrat'; color:var(--text-main); opacity:0.8; margin-bottom:40px; font-weight:600;">
+            Secure Cloud Login</div>
+
+        <div
+            style="background:var(--bg-color); box-shadow:var(--outer-shadow); padding:40px; border-radius:30px; width:90%; max-width:350px; display:flex; flex-direction:column; gap:20px;">
+            <input type="text" id="login-email" placeholder="Username (Имя пользователя)" autocomplete="off"
+                style="padding:15px; border-radius:15px; border:none; box-shadow:var(--inner-shadow); background:var(--bg-color); color:var(--text-main); font-family:inherit;">
+            <input type="password" id="login-pass" placeholder="Password (Пароль)" autocomplete="off"
+                style="padding:15px; border-radius:15px; border:none; box-shadow:var(--inner-shadow); background:var(--bg-color); color:var(--text-main); font-family:inherit;">
+
+            <button onclick="loginEmail()"
+                style="padding:15px; border-radius:15px; border:none; background:var(--accent-blue); color:white; font-weight:800; cursor:pointer; box-shadow:var(--outer-shadow); font-family:inherit; font-size:1.1rem;">Login</button>
+
+            <div id="auth-error-msg"
+                style="color:var(--wrong); font-size:0.85rem; text-align:center; min-height:20px; font-weight:600;">
+            </div>
+        </div>
+    </div>
+
+    <div id="error-banner"></div>
+
+    <div id="loader">
+        <h2 class="names" style="font-family: 'Comfortaa';">Загружаем магию...</h2>
+        <div class="loader-spinner"></div>
+    </div>
+
+    <div id="finish-overlay">
+        <h1 style="color:white; text-align:center; font-family: 'Comfortaa'; font-size: 2.2rem; margin-bottom: 20px;">ТЫ
+            СУПЕР! 🎉</h1>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+            <button class="word-chip" onclick="nextRound()">Ещё раунд!</button>
+            <button class="word-chip" onclick="resetApp()" style="background:#ff8b94; color:white;">Начать
+                сначала</button>
+        </div>
+    </div>
+
+    <header class="header">
+        <button id="theme-toggle" class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">🌙</button>
+        <div class="app-title-card">
+            <span class="names">Лера и Женя</span>
+            <span class="sub-title">Learn English</span>
+            <span class="round-info" id="round-title">Загрузка...</span>
+        </div>
+        <div class="progress-container">
+            <div class="progress-info" id="progress-percent">0%</div>
+            <div class="progress-track">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="game-container" id="game-area"></main>
+    <div id="step-counter">0/0</div>
+
+    <nav class="tab-bar">
+        <button id="nav-dict" class="nav-btn active" onclick="setMode('dict')">🃏 Слова</button>
+        <button id="nav-blanks" class="nav-btn" onclick="setMode('blanks')">✍️ Пропуски</button>
+        <button id="nav-const" class="nav-btn" onclick="setMode('const')">🧩 Сборка</button>
+        <button id="nav-scenarios" class="nav-btn" onclick="setMode('scenarios')">💬 Диалоги</button>
+        <button id="nav-practice" class="nav-btn" onclick="setMode('practice')">🎤 Практика</button>
+        <button id="nav-profile" class="nav-btn" onclick="openProfile()">👤</button>
+    </nav>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

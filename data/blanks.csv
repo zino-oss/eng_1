@@ -1,0 +1,51 @@
+round,sentence,opt0,opt1,opt2,opt3,correct
+1,I go ___ school.,in,to,at,on,1
+2,She ___ beautifully.,sing,sang,sings,sung,2
+3,They are ___ football.,play,plays,played,playing,3
+4,He ___ a blue shirt.,wear,wears,wearing,wore,1
+5,We ___ happy today.,am,is,are,be,2
+6,___ you like coffee?,Do,Does,Are,Is,0
+7,I have ___ apple.,a,an,the,some,1
+8,The cat is ___ the table.,on,in,at,by,0
+9,She ___ not like pizza.,do,does,is,are,1
+10,Look ___ the sky!,on,in,at,to,2
+11,Where ___ you live?,do,does,are,is,0
+12,He is ___ tall.,very,much,many,such,0
+13,I ___ a student.,am,is,are,be,0
+14,They ___ from Israel.,am,is,are,be,2
+15,What ___ your name?,am,is,are,be,1
+16,It ___ raining yesterday.,is,are,was,were,2
+17,We ___ to the cinema.,go,goes,went,gone,2
+18,She ___ a new car.,have,has,had,having,1
+19,Can you ___ me?,help,helps,helped,helping,0
+20,I like to ___ books.,read,reads,readed,reading,0
+21,___ is the nearest bank?,Who,Where,What,When,1
+22,How ___ is this?,much,many,more,most,0
+23,I ___ 25 years old.,have,am,is,are,1
+24,He ___ English very well.,speak,speaks,spoke,spoken,1
+25,We are ___ dinner.,eat,eats,eating,ate,2
+26,The dog is ___ there.,over,under,in,on,0
+27,This book belongs ___ me.,for,to,with,by,1
+28,I usually wake ___ at 7.,up,on,in,to,0
+29,She is good ___ math.,in,at,on,for,1
+30,I am looking ___ my keys.,at,for,to,in,1
+31,He will arrive ___ 5 PM.,in,at,on,to,1
+32,They always go there ___ foot.,by,on,with,in,1
+33,The movie starts ___ an hour.,in,at,on,by,0
+34,Please turn ___ the light.,on,in,at,under,0
+35,I listen ___ music every day.,for,at,to,with,2
+36,Are you afraid ___ dogs?,from,of,with,by,1
+37,She is smiling ___ him.,at,for,to,with,0
+38,He divided the apple ___ two.,in,into,for,at,1
+39,I agreed ___ his proposal.,for,to,with,by,1
+40,The train departs ___ Paris.,to,for,at,in,1
+41,We will wait ___ him.,to,for,at,with,1
+42,She was born ___ 1990.,at,on,in,for,2
+43,We usually meet ___ Sunday.,at,in,on,by,2
+44,They are interested ___ art.,for,in,with,at,1
+45,He apologized ___ being late.,for,to,with,at,0
+46,I prefer tea ___ coffee.,than,to,from,with,1
+47,She is married ___ a doctor.,with,to,for,by,1
+48,He is very different ___ his brother.,from,than,to,with,0
+49,The box was full ___ apples.,with,of,from,by,1
+50,We are proud ___ you.,of,for,with,in,0
